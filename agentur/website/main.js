@@ -15,6 +15,15 @@
 
   if (year) year.textContent = String(new Date().getFullYear());
 
+  // Vorher-Nachher-Regler
+  const ba = document.getElementById('ba');
+  const baRange = document.getElementById('ba-range');
+  if (ba && baRange) {
+    const setPos = () => ba.style.setProperty('--pos', baRange.value + '%');
+    baRange.addEventListener('input', setPos);
+    setPos();
+  }
+
   // Mobiles Menü
   if (burger && nav) {
     burger.addEventListener('click', () => {
