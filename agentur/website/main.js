@@ -5,7 +5,7 @@
   // Formular-Dienst (z. B. Formspree oder Web3Forms). Leer lassen = Anfrage wird per E-Mail-Programm geöffnet.
   const FORM_ENDPOINT = '';
   // WhatsApp-Nummer im internationalen Format ohne + und Leerzeichen, z. B. '41791234567'. Leer = kein WhatsApp-Knopf.
-  const WHATSAPP = '';
+  const WHATSAPP = '41799006700';
   // Link zur Terminbuchung (z. B. Calendly oder Cal.com). Leer = kein Buchungsknopf.
   const BOOKING_URL = '';
 

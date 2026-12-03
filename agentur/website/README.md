@@ -4,13 +4,12 @@ Statische Website (HTML/CSS/JS), keine Installation nötig.
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite Deutsch: Leistungen, 360°-Demo, Branchen, Preise mit Preisrechner, Ablauf, FAQ, Kontakt |
+| `index.html` | Startseite Deutsch: Leistungen, 360°-Demo, Branchen, Preise, Ablauf, FAQ, Kontakt |
 | `en/index.html` | Startseite Englisch (gleicher Aufbau) |
 | `impressum.html` | Impressum (rot markierte Stellen ausfüllen) |
 | `datenschutz.html` | Datenschutzerklärung nach Schweizer DSG (rot markierte Stellen ausfüllen) |
 | `style.css` | Design (Farben oben: `:root` = Nacht, `[data-theme=light]` = Tag) |
 | `main.js` | Einstellungen (Formular, WhatsApp, Terminbuchung), Menü, Kontaktformular, Vorher-Nachher-Regler |
-| `calc.js` | Preisrechner im Abschnitt „Preise“ |
 | `theme.js` | Tag-/Nacht-Modus (Knopf in der Navigation, Wahl wird im Browser gespeichert) |
 | `demo360.js` | 360°-Rundgang (zwei Räume, Hotspots). Lädt three.js erst, wenn man zum Rundgang scrollt |
 | `img/` | Alle Bilder im WebP-Format (aktuell KI-generierte Symbolbilder von Higgsfield), `og.jpg`/`og-en.jpg` = Vorschaubild beim Teilen |
@@ -31,14 +30,13 @@ Statische Website (HTML/CSS/JS), keine Installation nötig.
 
 ## Preise ändern
 
-Preise stehen an **drei Stellen** und müssen gleich bleiben:
+Preise stehen an **zwei Stellen** und müssen gleich bleiben:
 1. `index.html`, Abschnitt `id="preise"` (Deutsch)
 2. `en/index.html`, Abschnitt `id="preise"` (Englisch)
-3. `calc.js`, Liste `GROUPS` (Preisrechner, Deutsch und Englisch)
 
 ## Texte ändern
 
-Deutsch steht in `index.html`, Englisch in `en/index.html`. Wenn du einen Text änderst, passe ihn in beiden Dateien an. Texte im 360°-Rundgang, im Preisrechner und in den Formular-Meldungen stehen zweisprachig in `demo360.js`, `calc.js` und `main.js`.
+Deutsch steht in `index.html`, Englisch in `en/index.html`. Wenn du einen Text änderst, passe ihn in beiden Dateien an. Texte im 360°-Rundgang und in den Formular-Meldungen stehen zweisprachig in `demo360.js` und `main.js`.
 
 ## Eigene Fotos einsetzen
 
