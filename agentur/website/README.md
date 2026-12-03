@@ -58,11 +58,27 @@ Alle Bilder liegen im Ordner `img/` als **WebP** (kleiner und schneller als JPG)
 
 Tipp: Bilder unter 300 KB halten. KI-generierte Bilder als Symbolbild kennzeichnen, solange es keine echten Kundenprojekte sind.
 
-## Online stellen (Schweizer Hosting empfohlen)
+## Online (eigener Infomaniak-VPS)
 
-- **Infomaniak** oder **Hostpoint**: Domain `rundum-media.ch` + Webhosting buchen, alle Dateien (inkl. Ordner `en`, `img`, `fonts`, `vendor`) per FTP/Dateimanager hochladen.
-- **Gratis-Alternative:** Netlify oder Cloudflare Pages – Ordner hochladen, eigene Domain verbinden.
-- Danach in der [Google Search Console](https://search.google.com/search-console) die Domain bestätigen und `https://rundum-media.ch/sitemap.xml` einreichen.
+Die Seite läuft auf dem eigenen VPS (nginx, neben fleetos):
+
+- Dateien: `/var/www/rundum-media`
+- nginx: `/etc/nginx/sites-available/rundum-media` (HTTPS per Let's Encrypt/certbot, erneuert sich automatisch)
+- DNS bei Infomaniak: A/AAAA für `rundum-media.ch` und `www` zeigen auf den VPS
+
+**Änderungen hochladen** (Windows PowerShell, im Ordner mit dem neuen Paket):
+
+```powershell
+scp -i C:\keys\server-key rundum-media-website.tar.gz ubuntu@179.237.69.156:~
+```
+
+Dann auf dem Server:
+
+```bash
+sudo tar xzf ~/rundum-media-website.tar.gz -C /var/www/rundum-media && rm ~/rundum-media-website.tar.gz
+```
+
+Noch offen: Domain in der [Google Search Console](https://search.google.com/search-console) bestätigen und `https://rundum-media.ch/sitemap.xml` einreichen.
 
 ## Lokal ansehen
 
