@@ -37,39 +37,51 @@ Nicht alles gleich laut verkaufen. **Starte mit dem Immobilien-Paket** (Drohne +
 
 ---
 
-## 2. Preise (Richtpreise Zürich, Einstieg)
+## 2. Preise (Einführungspreise Zürich)
 
-| Paket | Preis | Zeitaufwand ca. |
-|---|---|---|
-| One-Pager Website | ab CHF 1'490 | 15–20 h |
-| Business-Website (bis 6 Seiten) | ab CHF 3'490 | 35–50 h |
-| Hosting & Wartung | ab CHF 59 / Mt. | 1 h / Mt. |
-| Video-Paket S (4 Reels) | ab CHF 790 / Mt. | 8–10 h / Mt. |
-| Video-Paket M (8 Reels) | ab CHF 1'390 / Mt. | 14–18 h / Mt. |
-| Komplettbetreuung Social Media | ab CHF 1'890 / Mt. | 20–25 h / Mt. |
-| Drohnenfotos (10 Bilder) | ab CHF 390 | 2–3 h |
-| 360°-Rundgang Wohnung | ab CHF 390 | 2–3 h |
-| **Objekt-Komplettpaket** (Drohne + 360° + Video) | **ab CHF 1'290** | 6–8 h |
-| Hotel-Imagefilm | ab CHF 2'490 | 20–30 h |
-| 360°-Rundgang Hotel | ab CHF 990 | 6–10 h |
-| Drohnenvideo Lage (Hotel) | ab CHF 690 | 4–6 h |
-| Google-Unternehmensprofil (einmalig) | ab CHF 390 | 3–4 h |
-| SEO-Startpaket (Analyse + Optimierung) | ab CHF 990 | 8–12 h |
-| SEO-Betreuung | ab CHF 390 / Mt. | 3–5 h / Mt. |
-| KI-Visualisierung Neubau | ab CHF 690 | 4–8 h |
-| Baufortschritt per Drohne | ab CHF 290 / Flug | 2 h |
-| Referenzvideo Bauprojekt | ab CHF 1'190 | 8–10 h |
+Bewusst ca. 15–35 % unter dem Marktdurchschnitt, um die ersten Kunden und Referenzen zu gewinnen. Marktvergleich: siehe Recherche im Chat (newhome.ch, beyondweb.ch u. a.).
+
+| Paket | Einführungspreis | Marktpreis ca. | Zeitaufwand ca. | Stundensatz ca. |
+|---|---|---|---|---|
+| One-Pager Website | ab CHF 1'190 | 900–6'400 (Ø 3'100) | 12–16 h | 75–100 |
+| Business-Website (bis 6 Seiten) | ab CHF 2'890 | 3'100–7'500+ | 30–40 h | 70–95 |
+| Hosting & Wartung | ab CHF 49 / Mt. | 25–250 / Mt. | 0.5 h / Mt. | – |
+| Google-Unternehmensprofil (einmalig) | ab CHF 290 | k. A. | 2–3 h | 95–145 |
+| SEO-Startpaket (Analyse + Optimierung) | ab CHF 790 | Audit 500–5'000 | 7–10 h | 80–110 |
+| SEO-Betreuung | ab CHF 350 / Mt. | 470–2'000 / Mt. | 3–4 h / Mt. | 85–115 |
+| Video-Paket S (4 Reels) | ab CHF 690 / Mt. | ab ca. 1'000 / Mt. | 8–10 h / Mt. | 70–85 |
+| Video-Paket M (8 Reels) | ab CHF 1'190 / Mt. | – | 14–16 h / Mt. | 75–85 |
+| Komplettbetreuung Social Media | ab CHF 1'590 / Mt. | 1'500–3'000+ / Mt. | 18–22 h / Mt. | 70–90 |
+| Drohnenfotos (10 Bilder) | ab CHF 290 | newhome: 399 (5 Bilder) | 2 h | 145 |
+| 360°-Rundgang Wohnung | ab CHF 290 | newhome: 450 | 2–3 h | 95–145 |
+| **Objekt-Komplettpaket** (Drohne + 360° + Video) | **ab CHF 790** | newhome: 499 ohne Video, +350 Video | 6–7 h | 110–130 |
+| Hotel-Imagefilm | ab CHF 2'290 | 2'000–10'000 | 20–28 h | 80–115 |
+| 360°-Rundgang Hotel | ab CHF 790 | – | 5–8 h | 100–160 |
+| Drohnenvideo Lage (Hotel) | ab CHF 590 | Drohnenpilot ab ca. 2'000/Tag | 4–5 h | 120–150 |
+| KI-Visualisierung Neubau | ab CHF 590 | geschätzt | 4–6 h | 100–150 |
+| Baufortschritt per Drohne | ab CHF 240 / Flug | geschätzt | 2 h | 120 |
+| Referenzvideo Bauprojekt | ab CHF 990 | geschätzt | 8–10 h | 100–125 |
+
+**Untergrenze:** Nie unter ca. **CHF 65 pro Stunde** gehen. Darunter deckst du nach AHV, Steuern, Software und Versicherung kaum mehr deine Kosten. Tipp: Mit Vorlagen (z. B. Framer-Templates, CapCut-Vorlagen) sinkt dein Zeitaufwand, dann steigt dein Stundensatz automatisch.
 
 **Regeln:**
 - 50 % Anzahlung bei Projekten, Rest bei Abnahme. Abos monatlich im Voraus.
-- Die ersten 2–3 Kunden dürfen günstiger sein (Referenz-Rabatt) – im Gegenzug: Erlaubnis, die Arbeit als Referenz zu zeigen + Google-Bewertung.
-- Preise nach 5 zufriedenen Kunden erhöhen.
+- Auf der Website steht «Einführungspreise». So ist klar, dass die Preise später steigen.
+- Rabatte nur gegen Gegenleistung: Referenz auf der Website + Google-Bewertung.
+- Keine weiteren Rabatte auf die Einführungspreise geben.
+
+**Plan für Preiserhöhung:**
+| Wann | Was |
+|---|---|
+| Nach 5 zufriedenen Kunden **oder** nach 6 Monaten | Preise für **Neukunden** um ca. 15–20 % erhöhen |
+| Nach 12 Monaten | Auf Marktniveau (siehe Spalte «Marktpreis») |
+| Bestehende Abo-Kunden | Behalten ihren Preis 6–12 Monate, dann mit 1 Monat Vorankündigung anpassen |
 
 **Rechenbeispiel Nebeneinkommen (ca. 20 h/Woche):**
-2 Makler mit je 2 Objektpaketen/Monat (4 × 1'290 = 5'160) **oder** realistischer zum Start:
-1 Video-Paket S (790) + 2 Objektpakete (2'580) + 3 Hosting-Abos (177) ≈ **CHF 3'500 / Monat**.
+1 Video-Paket S (690) + 2 Objektpakete (1'580) + 3 Hosting-Abos (147) ≈ **CHF 2'400 Umsatz / Monat**.
+Mit 3 zusätzlichen SEO-Abos (3 × 350 = 1'050) ≈ **CHF 3'450 Umsatz / Monat**.
 
-**SEO-Tipp:** Jede Website, die du verkaufst, mit einem Google-Profil (390) und SEO-Betreuung (390/Mt.) anbieten. 5 SEO-Abos = CHF 1'950 / Monat bei nur ca. 20 h Aufwand.
+⚠️ **Umsatz ist nicht Gewinn:** Abzüglich AHV (ca. 10 %), Steuern, Software und Versicherung bleiben grob **60–70 %**. In den ersten Monaten ist mit deutlich weniger zu rechnen, bis feste Kunden da sind.
 
 ---
 
@@ -153,7 +165,7 @@ Drohne · Drohnenführerschein · 360°-Kamera
 ### Woche 3–8: Aktiv akquirieren
 1. **Immobilienmakler:** Auf Homegate / ImmoScout24 Inserate in Zürich suchen, bei denen **keine Drohne / kein 360°** dabei ist → Makler notieren.
 2. **Nachricht/Anruf** (Vorlage):
-   > Grüezi Frau/Herr …, ich habe Ihr Inserat an der [Strasse] gesehen. Ich mache Drohnenaufnahmen und 360°-Rundgänge für Liegenschaften in Zürich. Darf ich Ihnen ein Beispiel zeigen? Beim ersten Objekt erhalten Sie 30 % Einführungsrabatt.
+   > Grüezi Frau/Herr …, ich habe Ihr Inserat an der [Strasse] gesehen. Ich mache Drohnenaufnahmen und 360°-Rundgänge für Liegenschaften in Zürich. Darf ich Ihnen ein Beispiel zeigen? Drohnenbilder, 360°-Rundgang und Video gibt es aktuell zum Einführungspreis ab CHF 790 pro Objekt.
 3. **Hotels:** Hotels mit veralteten Bildern / ohne Reels anschreiben, eine kurze Demo mitschicken.
 4. **Pro Woche:** 20 Kontakte anschreiben, 5 nachfassen, Ziel 1–2 Erstgespräche.
 5. **Sichtbarkeit:** Google-Unternehmensprofil für Rundum Media, Eintrag auf local.ch / search.ch, LinkedIn-Profil.
