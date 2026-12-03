@@ -9,7 +9,8 @@ Statische Website (HTML/CSS/JS), keine Installation nötig.
 | `datenschutz.html` | Datenschutzerklärung nach Schweizer DSG (rot markierte Stellen ausfüllen) |
 | `style.css` | Design (Farben oben in `:root`) |
 | `main.js` | Menü, Kontaktformular, Vorher-Nachher-Regler |
-| `demo360.js` | Interaktive 3D-Beispielwohnung (360°-Demo) |
+| `demo360.js` | 360°-Rundgang (zwei Räume, Hotspots), zeigt die Panoramen aus `img/` |
+| `img/` | Alle Fotos (aktuell KI-generierte Symbolbilder von Higgsfield) |
 | `vendor/three.min.js` | 3D-Bibliothek three.js r128 (MIT-Lizenz, siehe `vendor/three-LICENSE.txt`), lokal eingebunden |
 | `favicon.svg` | Browser-Icon |
 
@@ -23,7 +24,7 @@ Statische Website (HTML/CSS/JS), keine Installation nötig.
 
 ## Eigene Fotos einsetzen
 
-Lege einen Ordner `img/` neben `index.html` an und speichere deine Fotos mit diesen Namen. Sie ersetzen die Illustrationen automatisch, sobald die Datei existiert:
+Alle Bilder liegen im Ordner `img/`. Aktuell sind es KI-generierte Symbolbilder (auf der Seite so gekennzeichnet). Sobald du echte Projekte hast, ersetzt du sie einfach durch Fotos mit dem gleichen Dateinamen:
 
 | Datei | Wo | Format |
 |---|---|---|
@@ -32,6 +33,12 @@ Lege einen Ordner `img/` neben `index.html` an und speichere deine Fotos mit die
 | `img/reel-3.jpg` | Handy-Reel, 3. Bild (Betrieb/Handwerk) | Hochformat 9:16 |
 | `img/vorher.jpg` | Vorher-Nachher-Regler, links (Drohnenfoto) | Querformat 4:3, z. B. 1600×1200 |
 | `img/nachher.jpg` | Vorher-Nachher-Regler, rechts (KI-Visualisierung) | gleicher Ausschnitt wie vorher.jpg |
+| `img/hero.jpg` | Grosses Bild oben (Gebäude rechts, links Platz für Text) | Breitformat 21:9, z. B. 2240×960 |
+| `img/brot.jpg` | Website-Beispiel „Bäckerei Muster“ | 4:3 |
+| `img/branche-immobilien.jpg`, `branche-hotel.jpg`, `branche-kmu.jpg`, `branche-bau.jpg` | Abschnitt „Für wen wir arbeiten“ | 4:3, z. B. 800×600 |
+| `img/pano-wohnen.jpg`, `img/pano-schlafen.jpg` | 360°-Rundgang | 360°-Panorama 2:1 (equirektangulär), z. B. 4096×2048, direkt aus der 360°-Kamera |
+
+**Eigener 360°-Rundgang:** Exportiere das Panorama aus der App deiner 360°-Kamera als JPG (2:1) und ersetze die Datei. Die Punkte im Rundgang stellst du in `demo360.js` oben bei `ROOMS` ein: `u` ist die Position von links nach rechts im Bild (0 bis 1), `v` von oben nach unten (0 bis 1). Beispiel: ein Fenster in der Bildmitte hat `u: .5, v: .5`.
 
 Tipp: Bilder vorher auf unter 300 KB komprimieren (z. B. mit squoosh.app). KI-generierte Bilder als Symbolbild kennzeichnen, solange es keine echten Kundenprojekte sind.
 
@@ -42,4 +49,10 @@ Tipp: Bilder vorher auf unter 300 KB komprimieren (z. B. mit squoosh.app). KI-ge
 
 ## Lokal ansehen
 
-`index.html` im Browser öffnen (Doppelklick).
+Der 360°-Rundgang lädt Bilder per WebGL und funktioniert deshalb **nicht per Doppelklick** (`file://`), sondern nur über einen Webserver. Lokal z. B. im Ordner `website` ausführen:
+
+```bash
+python3 -m http.server 8000
+```
+
+Danach `http://localhost:8000` im Browser öffnen. Online (Hosting) funktioniert alles automatisch.

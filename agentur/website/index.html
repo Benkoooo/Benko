@@ -41,67 +41,14 @@
   <div class="hero-fig" aria-hidden="true">
     <svg id="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice">
       <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#0a0d12"/><stop offset=".62" stop-color="#18222d"/><stop offset=".78" stop-color="#2b2730"/>
-        </linearGradient>
-        <radialGradient id="glow" cx=".72" cy=".76" r=".45">
-          <stop offset="0" stop-color="#e4262f" stop-opacity=".28"/><stop offset="1" stop-color="#e4262f" stop-opacity="0"/>
-        </radialGradient>
-        <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#1a2631"/><stop offset="1" stop-color="#0b1016"/>
-        </linearGradient>
         <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stop-color="#0c1016" stop-opacity=".9"/><stop offset=".55" stop-color="#0c1016" stop-opacity="0"/>
+          <stop offset="0" stop-color="#0c1016" stop-opacity=".92"/><stop offset=".38" stop-color="#0c1016" stop-opacity=".6"/><stop offset=".62" stop-color="#0c1016" stop-opacity="0"/>
         </linearGradient>
-        <pattern id="win" width="22" height="26" patternUnits="userSpaceOnUse">
-          <rect width="22" height="26" fill="#1d252e"/><rect x="5" y="6" width="12" height="13" fill="#f6e7c8" opacity=".85"/>
-        </pattern>
-        <pattern id="win2" width="22" height="26" patternUnits="userSpaceOnUse">
-          <rect width="22" height="26" fill="#141a21"/><rect x="5" y="6" width="12" height="13" fill="#f6e7c8" opacity=".35"/>
-        </pattern>
-        <path id="tree" d="M0 0 L9 -34 L18 0 Z"/>
-        <path id="orbit" d="M635,372 a210,74 0 1,0 420,0 a210,74 0 1,0 -420,0"/>
+        <path id="orbit" d="M600,330 a275,82 0 1,0 550,0 a275,82 0 1,0 -550,0"/>
       </defs>
 
-      <rect width="1200" height="700" fill="url(#sky)"/>
-      <rect width="1200" height="700" fill="url(#glow)"/>
-      <g fill="#dfe8ee">
-        <circle cx="140" cy="90" r="1.4" opacity=".7"/><circle cx="310" cy="160" r="1" opacity=".5"/><circle cx="520" cy="70" r="1.2" opacity=".6"/>
-        <circle cx="700" cy="140" r="1" opacity=".5"/><circle cx="880" cy="60" r="1.5" opacity=".8"/><circle cx="1010" cy="170" r="1" opacity=".5"/>
-        <circle cx="1120" cy="95" r="1.3" opacity=".6"/><circle cx="960" cy="230" r="1" opacity=".4"/><circle cx="420" cy="240" r="1" opacity=".4"/>
-        <circle cx="60" cy="210" r="1.1" opacity=".5"/><circle cx="1180" cy="250" r="1" opacity=".4"/><circle cx="620" cy="200" r="1.2" opacity=".5"/>
-      </g>
-
-      <path d="M0 470 L120 440 L230 462 L360 425 L470 455 L560 410 L640 440 L720 360 L790 405 L860 330 L940 392 L1010 345 L1090 400 L1200 370 L1200 525 L0 525 Z" fill="#1c2733"/>
-      <path d="M720 360 L742 384 L730 380 L712 392 L700 376 Z M860 330 L886 360 L870 355 L852 370 L838 352 Z M1010 345 L1032 368 L1018 364 L1000 376 L992 362 Z" fill="#c9d6df" opacity=".32"/>
-      <path d="M0 500 L150 478 L300 494 L430 470 L560 492 L640 482 L760 500 L1200 488 L1200 525 L0 525 Z" fill="#121921"/>
-
-      <rect y="522" width="1200" height="178" fill="url(#lake)"/>
-      <g fill="#8fc3d6" opacity=".14">
-        <rect x="120" y="560" width="160" height="2"/><rect x="420" y="600" width="220" height="2"/><rect x="980" y="585" width="140" height="2"/>
-        <rect x="260" y="650" width="120" height="2"/><rect x="760" y="640" width="90" height="2"/>
-      </g>
-
-      <use href="#orbit" fill="none" stroke="#8fc3d6" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 9"/>
-
-      <g>
-        <polygon points="930,382 958,368 958,520 930,522" fill="#0f141a"/>
-        <rect x="770" y="382" width="160" height="140" fill="url(#win)"/>
-        <rect x="770" y="378" width="160" height="6" fill="#2c3541"/>
-        <polygon points="806,330 900,330 916,322 916,370 900,382 806,382" fill="#10161c"/>
-        <rect x="806" y="334" width="94" height="48" fill="url(#win2)"/>
-        <rect x="802" y="328" width="100" height="5" fill="#2c3541"/>
-        <rect x="770" y="380" width="160" height="2" fill="#8fc3d6" opacity=".5"/>
-      </g>
-      <g fill="#0d1318">
-        <use href="#tree" x="700" y="522"/><use href="#tree" x="722" y="522"/><use href="#tree" x="742" y="522"/>
-        <use href="#tree" x="962" y="522"/><use href="#tree" x="984" y="522"/><use href="#tree" x="1100" y="522"/>
-      </g>
-      <rect x="0" y="520" width="1200" height="4" fill="#0d1318"/>
-      <g opacity=".22" transform="translate(0 1044) scale(1 -1)">
-        <rect x="770" y="382" width="160" height="140" fill="url(#win)"/>
-        <rect x="806" y="334" width="94" height="48" fill="url(#win2)"/>
-      </g>
+      <image href="img/hero.jpg" x="0" y="0" width="1200" height="700" preserveAspectRatio="xMaxYMax slice"/>
+      <use href="#orbit" fill="none" stroke="#8fc3d6" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 9"/>
 
       <g id="drone">
         <g transform="scale(1.35)">
@@ -119,6 +66,7 @@
 
       <rect width="1200" height="700" fill="url(#fade)"/>
     </svg>
+    <span class="ex hero-ex">KI-Symbolbild</span>
   </div>
   <div class="wrap">
     <h1>Websites, Videos und 360°-Rundgänge aus Zürich</h1>
@@ -160,7 +108,7 @@
               <div class="bnav"><b>Bäckerei Muster</b><span></span><span></span><span></span><em>Bestellen</em></div>
               <div class="bhero">
                 <div><strong>Frisches Brot aus dem Kreis 4</strong><p></p><p class="s"></p><em>Sortiment ansehen</em></div>
-                <svg viewBox="0 0 160 110" aria-hidden="true"><rect width="160" height="110" rx="8" fill="#e9dcc6"/><ellipse cx="80" cy="78" rx="62" ry="14" fill="#cdb894"/><path d="M28 72c0-26 22-40 52-40s52 14 52 40c0 6-22 9-52 9s-52-3-52-9z" fill="#b97b3f"/><path d="M28 72c0-26 22-40 52-40s52 14 52 40" fill="none" stroke="#8a5528" stroke-width="3"/><path d="M52 44l10 14M74 38l8 16M96 40l8 15" stroke="#e8c48c" stroke-width="5" stroke-linecap="round"/></svg>
+                <img src="img/brot.jpg" alt="" width="640" height="482" loading="lazy">
               </div>
               <div class="bcards"><span></span><span></span><span></span></div>
             </div>
@@ -293,7 +241,7 @@
       <h2>Sehen Sie sich um</h2>
       <p class="lead">So fühlt sich ein Rundgang für Ihre Interessenten an. Ziehen Sie mit der Maus oder dem Finger, zoomen Sie und tippen Sie auf die Punkte.</p>
     </div>
-    <div class="pano" id="pano" tabindex="0" aria-label="Interaktiver 3D-Rundgang durch eine Beispielwohnung. Mit Pfeiltasten umsehen.">
+    <div class="pano" id="pano" tabindex="0" aria-label="Interaktiver 360°-Rundgang durch eine Beispielwohnung. Mit Pfeiltasten umsehen.">
       <div class="pano-ui">
         <span class="pano-tag">Beispielwohnung · 4.5 Zimmer · Zürich</span>
         <div class="pano-btns">
@@ -301,11 +249,15 @@
           <button type="button" id="pano-full">Vollbild</button>
         </div>
       </div>
+      <div class="pano-rooms" role="group" aria-label="Raum wählen">
+        <button type="button" data-room="wohnen" aria-pressed="true">Wohnzimmer</button>
+        <button type="button" data-room="schlafen" aria-pressed="false">Schlafzimmer</button>
+      </div>
       <div class="pano-hint" id="pano-hint">Ziehen zum Umsehen</div>
       <div class="pano-info" id="pano-info" role="status" aria-live="polite"></div>
-      <p class="pano-fallback" id="pano-fallback">Der 3D-Rundgang wird geladen …</p>
+      <p class="pano-fallback" id="pano-fallback">Der 360°-Rundgang wird geladen …</p>
     </div>
-    <p class="note">Diese Demo ist in 3D gezeichnet. Echte Rundgänge erstellen wir mit der 360°-Kamera direkt in Ihrem Objekt.</p>
+    <p class="note">Die Beispielwohnung ist ein KI-generiertes Panorama. Echte Rundgänge fotografieren wir mit der 360°-Kamera direkt in Ihrem Objekt.</p>
   </div>
 </section>
 
@@ -316,11 +268,12 @@
       <p class="lead">Vier Branchen, in denen gute Bilder und ein klarer Auftritt direkt zu mehr Anfragen führen.</p>
     </div>
     <div class="ind-grid">
-      <div><strong>Immobilien</strong><h3>Schneller verkaufen und vermieten</h3><p>Drohnenaufnahmen, 360°-Rundgang und Video für jedes Objekt. Auf Wunsch mit eigener Objekt-Website.</p></div>
-      <div><strong>Hotellerie &amp; Gastronomie</strong><h3>Gäste buchen, was sie sehen</h3><p>Zimmer als 360°-Rundgang, Imagefilm aus der Luft und laufend Reels für Instagram und TikTok.</p></div>
-      <div><strong>KMU &amp; Gewerbe</strong><h3>Gefunden werden in Zürich</h3><p>Website, Google-Unternehmensprofil und regelmässige Videos, die zeigen, was Sie können.</p></div>
-      <div><strong>Bau &amp; Architektur</strong><h3>Projekte zeigen, bevor sie stehen</h3><p>KI-Visualisierungen vor Baubeginn, Baufortschritt aus der Luft und Referenzvideos fertiger Bauten.</p></div>
+      <div><img src="img/branche-immobilien.jpg" alt="Mehrfamilienhaus mit Garten am See" width="800" height="603" loading="lazy"><strong>Immobilien</strong><h3>Schneller verkaufen und vermieten</h3><p>Drohnenaufnahmen, 360°-Rundgang und Video für jedes Objekt. Auf Wunsch mit eigener Objekt-Website.</p></div>
+      <div><img src="img/branche-hotel.jpg" alt="Hotelzimmer mit Blick auf die Alpen" width="800" height="603" loading="lazy"><strong>Hotellerie &amp; Gastronomie</strong><h3>Gäste buchen, was sie sehen</h3><p>Zimmer als 360°-Rundgang, Imagefilm aus der Luft und laufend Reels für Instagram und TikTok.</p></div>
+      <div><img src="img/branche-kmu.jpg" alt="Barista giesst Latte Art in einem Café" width="800" height="603" loading="lazy"><strong>KMU &amp; Gewerbe</strong><h3>Gefunden werden in Zürich</h3><p>Website, Google-Unternehmensprofil und regelmässige Videos, die zeigen, was Sie können.</p></div>
+      <div><img src="img/branche-bau.jpg" alt="Tablet mit Visualisierung vor einer Baustelle" width="800" height="603" loading="lazy"><strong>Bau &amp; Architektur</strong><h3>Projekte zeigen, bevor sie stehen</h3><p>KI-Visualisierungen vor Baubeginn, Baufortschritt aus der Luft und Referenzvideos fertiger Bauten.</p></div>
     </div>
+    <p class="note">Bilder in diesem Abschnitt: KI-generierte Symbolbilder, keine Kundenprojekte.</p>
   </div>
 </section>
 

@@ -300,7 +300,8 @@ footer a:hover{color:var(--ink)}
 .t-reel,.t-cal{grid-column:span 12}
 .tile .vis{height:250px;padding:16px}
 .bhero{grid-template-columns:1fr}
-.bhero svg{display:none}
+.bhero svg,.bhero img{display:none}
+.hs.go span{display:block}
 .t-360 .vis{min-height:180px}
 .t-360 .txt{padding:22px 24px 26px}
 .hs span{display:none}
@@ -317,3 +318,19 @@ html{scroll-behavior:auto}
 .ex{z-index:5}
 .ba-l.after{z-index:1}
 .ba-l.before{z-index:2}
+.hero-ex{top:auto;left:auto;right:16px;bottom:16px;font-size:11px}
+.bhero img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}
+.ind-grid div{display:flex;flex-direction:column}
+.ind-grid img{display:block;height:auto;width:calc(100% + 52px);max-width:none;margin:-30px -26px 24px;aspect-ratio:4/3;object-fit:cover}
+.pano-rooms{position:absolute;right:14px;bottom:14px;z-index:3;display:flex;gap:4px;background:#0f1114d9;border-radius:999px;padding:4px}
+.pano-rooms button{font:inherit;font-size:13px;font-weight:700;color:#fff;background:none;border:0;border-radius:999px;min-height:36px;padding:0 14px;cursor:pointer}
+.pano-rooms button[aria-pressed=true]{background:var(--red)}
+.pano-rooms button:focus-visible{outline:2px solid var(--ice)}
+.hs.go i{background:var(--red);box-shadow:0 0 0 6px #e4262f55,0 4px 12px #0006}
+.hs.go i::after{width:10px;height:10px;border-radius:0;background:none;border:solid #fff;border-width:3px 3px 0 0;transform:translateX(-2px) rotate(45deg)}
+@media(max-width:600px){
+.pano-rooms{left:14px;right:14px;justify-content:center}
+.pano-rooms button{flex:1}
+.pano-info{bottom:68px}
+.pano-hint{bottom:72px}
+}
