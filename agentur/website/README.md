@@ -10,7 +10,7 @@ Statische Website (HTML/CSS/JS), keine Installation nötig.
 | `datenschutz.html` | Datenschutzerklärung nach Schweizer DSG (rot markierte Stellen ausfüllen) |
 | `style.css` | Design (Farben oben: `:root` = Nacht, `[data-theme=light]` = Tag) |
 | `main.js` | Einstellungen (Formular, WhatsApp, Terminbuchung), Menü, Kontaktformular, Vorher-Nachher-Regler |
-| `theme.js` | Tag-/Nacht-Modus (Knopf in der Navigation, Wahl wird im Browser gespeichert) |
+| `theme.js` | Tag-/Nacht-Modus (Standard: Tag. Knopf in der Navigation, Wahl wird im Browser gespeichert) |
 | `demo360.js` | 360°-Rundgang (zwei Räume, Hotspots). Lädt three.js erst, wenn man zum Rundgang scrollt |
 | `img/` | Alle Bilder im WebP-Format (aktuell KI-generierte Symbolbilder von Higgsfield), `og.jpg`/`og-en.jpg` = Vorschaubild beim Teilen |
 | `fonts/` | Schrift Archivo, lokal eingebunden (keine Verbindung zu Google, Lizenz: `fonts/OFL-LICENSE.txt`) |
