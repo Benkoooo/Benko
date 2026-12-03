@@ -314,3 +314,6 @@ html{scroll-behavior:auto}
 }
 .t-web .vis,.t-seo .vis{place-items:end center;padding-bottom:0;height:300px}
 .t-web .browser,.t-seo .serp{border-radius:12px 12px 0 0}
+.ex{z-index:5}
+.ba-l.after{z-index:1}
+.ba-l.before{z-index:2}
