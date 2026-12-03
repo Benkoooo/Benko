@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
 </head>
 <body>
 <header class="nav">
@@ -18,6 +19,10 @@
       <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(0 2.2)"><path d="M15 53 V11" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" fill="none"/><circle cx="30" cy="25" r="14.5" fill="none" stroke="currentColor" stroke-width="7.5"/><path d="M35.5 38.6 L47 53" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" fill="none"/><circle cx="48" cy="8" r="5.2" fill="var(--red)"/></g></svg>
       Rundum Media
     </a>
+    <button class="theme" id="theme" type="button" aria-label="Tagmodus einschalten" title="Tag / Nacht">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
     <a class="btn btn-ghost" href="index.html">Zur Startseite</a>
   </div>
 </header>
@@ -60,5 +65,6 @@
     <a href="datenschutz.html">Datenschutz</a>
   </div>
 </footer>
+<script src="theme.js"></script>
 </body>
 </html>

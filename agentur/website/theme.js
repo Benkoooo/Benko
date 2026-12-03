@@ -1,0 +1,18 @@
+{
+  // Tag-/Nacht-Modus: Wahl wird im Browser gespeichert, sonst gilt die Systemeinstellung
+  const root = document.documentElement;
+  const btn = document.getElementById('theme');
+  const sync = () => {
+    const light = root.dataset.theme === 'light';
+    if (btn) {
+      btn.setAttribute('aria-label', light ? 'Nachtmodus einschalten' : 'Tagmodus einschalten');
+    }
+  };
+  if (!root.dataset.theme) root.dataset.theme = 'dark';
+  sync();
+  if (btn) btn.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) { /* privater Modus */ }
+    sync();
+  });
+}
