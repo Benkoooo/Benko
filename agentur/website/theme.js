@@ -5,7 +5,8 @@
   const sync = () => {
     const light = root.dataset.theme === 'light';
     if (btn) {
-      btn.setAttribute('aria-label', light ? 'Nachtmodus einschalten' : 'Tagmodus einschalten');
+      const en = root.lang.startsWith('en');
+      btn.setAttribute('aria-label', en ? (light ? 'Switch to night mode' : 'Switch to day mode') : (light ? 'Nachtmodus einschalten' : 'Tagmodus einschalten'));
     }
   };
   if (!root.dataset.theme) root.dataset.theme = 'dark';

@@ -1,5 +1,8 @@
 {
   // Interaktiver 360°-Rundgang: zwei Panoramabilder (equirektangulär 2:1) auf einer Kugel (three.js r128)
+  // Pfade relativ zu dieser Datei, damit es auch auf /en/ funktioniert
+  const BASE = document.currentScript ? document.currentScript.src : location.href;
+  const url = p => new URL(p, BASE).href;
   const box = document.getElementById('pano');
   const fb = document.getElementById('pano-fallback');
   const hint = document.getElementById('pano-hint');
@@ -7,27 +10,35 @@
   const autoBtn = document.getElementById('pano-auto');
   const fullBtn = document.getElementById('pano-full');
   const roomBtns = [...document.querySelectorAll('[data-room]')];
+  const EN = document.documentElement.lang.startsWith('en');
+  const tr = (de, en) => (EN ? en : de);
+  const MSG = {
+    noGl: tr('Ihr Browser kann den 360°-Rundgang leider nicht anzeigen.', 'Your browser cannot display the 360° tour, unfortunately.'),
+    file: tr('Der Rundgang braucht einen Webserver und funktioniert nicht direkt aus dem Ordner (siehe README).', 'The tour needs a web server and does not work when opened straight from the folder (see README).'),
+    fail: tr('Das Panorama konnte nicht geladen werden. Bitte laden Sie die Seite neu.', 'The panorama could not be loaded. Please reload the page.'),
+    noLib: tr('Der 360°-Rundgang konnte nicht geladen werden. Bitte laden Sie die Seite neu.', 'The 360° tour could not be loaded. Please reload the page.')
+  };
 
   // Räume. Hotspots als Bildposition: u = links→rechts (0–1), v = oben→unten (0–1).
   // Eigene Panoramen: Datei ersetzen und u/v der Punkte anpassen.
   const ROOMS = {
     wohnen: {
-      name: 'Wohnzimmer', src: 'img/pano-wohnen.jpg', start: [.607, .5],
+      name: tr('Wohnzimmer', 'Living room'), src: 'img/pano-wohnen.webp', start: [.607, .5],
       spots: [
-        { u: .607, v: .47, t: 'Seeblick', d: 'Raumhohe Fenster mit Blick über den Zürichsee bis in die Alpen.' },
-        { u: .286, v: .56, t: 'Offene Küche', d: 'Kochinsel mit Natursteinabdeckung, Platz für drei Hocker und eingebaute Geräte.' },
-        { u: .87, v: .6, t: 'Essbereich', d: 'Esstisch für sechs Personen direkt an der Fensterfront.' },
-        { u: .2, v: .8, t: 'Eichenparkett', d: 'Fischgrat-Parkett in Eiche, in allen Wohnräumen.' },
-        { u: .068, v: .49, t: 'Zum Schlafzimmer', go: 'schlafen' }
+        { u: .607, v: .47, t: tr('Seeblick', 'Lake view'), d: tr('Raumhohe Fenster mit Blick über den Zürichsee bis in die Alpen.', 'Floor-to-ceiling windows overlooking Lake Zurich all the way to the Alps.') },
+        { u: .286, v: .56, t: tr('Offene Küche', 'Open kitchen'), d: tr('Kochinsel mit Natursteinabdeckung, Platz für drei Hocker und eingebaute Geräte.', 'Kitchen island with a natural stone top, room for three stools and built-in appliances.') },
+        { u: .87, v: .6, t: tr('Essbereich', 'Dining area'), d: tr('Esstisch für sechs Personen direkt an der Fensterfront.', 'Table for six right by the window front.') },
+        { u: .2, v: .8, t: tr('Eichenparkett', 'Oak parquet'), d: tr('Fischgrat-Parkett in Eiche, in allen Wohnräumen.', 'Herringbone oak parquet in all living spaces.') },
+        { u: .068, v: .49, t: tr('Zum Schlafzimmer', 'To the bedroom'), go: 'schlafen' }
       ]
     },
     schlafen: {
-      name: 'Schlafzimmer', src: 'img/pano-schlafen.jpg', start: [.5, .52],
+      name: tr('Schlafzimmer', 'Bedroom'), src: 'img/pano-schlafen.webp', start: [.5, .52],
       spots: [
-        { u: .236, v: .46, t: 'Aussicht', d: 'Grosses Fenster mit Blick auf See und Altstadt.' },
-        { u: .52, v: .62, t: 'Ruhige Schlafzone', d: 'Hell, ruhig und mit Platz für ein grosses Doppelbett.' },
-        { u: .75, v: .5, t: 'Einbauschrank', d: 'Raumhoher Einbauschrank über die ganze Wand.' },
-        { u: .953, v: .5, t: 'Zum Wohnzimmer', go: 'wohnen' }
+        { u: .236, v: .46, t: tr('Aussicht', 'View'), d: tr('Grosses Fenster mit Blick auf See und Altstadt.', 'Large window overlooking the lake and the old town.') },
+        { u: .52, v: .62, t: tr('Ruhige Schlafzone', 'Quiet sleeping area'), d: tr('Hell, ruhig und mit Platz für ein grosses Doppelbett.', 'Bright, quiet and with room for a large double bed.') },
+        { u: .75, v: .5, t: tr('Einbauschrank', 'Built-in wardrobe'), d: tr('Raumhoher Einbauschrank über die ganze Wand.', 'Floor-to-ceiling wardrobe across the whole wall.') },
+        { u: .953, v: .5, t: tr('Zum Wohnzimmer', 'To the living room'), go: 'wohnen' }
       ]
     }
   };
@@ -43,7 +54,7 @@
     try {
       renderer = new T.WebGLRenderer({ antialias: true });
     } catch (e) {
-      fb.textContent = 'Ihr Browser kann den 360°-Rundgang leider nicht anzeigen.';
+      fb.textContent = MSG.noGl;
       return;
     }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -63,7 +74,7 @@
     const maxAniso = renderer.capabilities.getMaxAnisotropy();
     const load = key => {
       const r = ROOMS[key];
-      if (!r.tex) r.tex = new Promise((res, rej) => loader.load(r.src, t => {
+      if (!r.tex) r.tex = new Promise((res, rej) => loader.load(url(r.src), t => {
         t.encoding = T.sRGBEncoding;
         t.anisotropy = maxAniso;
         res(t);
@@ -131,9 +142,7 @@
         Object.keys(ROOMS).forEach(k => load(k).catch(() => {}));
       } catch (e) {
         cv.remove();
-        fb.textContent = location.protocol === 'file:'
-          ? 'Der Rundgang braucht einen Webserver und funktioniert nicht direkt aus dem Ordner (siehe README).'
-          : 'Das Panorama konnte nicht geladen werden. Bitte laden Sie die Seite neu.';
+        fb.textContent = location.protocol === 'file:' ? MSG.file : MSG.fail;
         if (!fb.isConnected) box.appendChild(fb);
       }
       busy = false;
@@ -207,8 +216,21 @@
     go('wohnen', true);
   };
 
+  // three.js (600 KB) erst laden, wenn der Rundgang in die Nähe des Bildschirms kommt
+  const boot = () => {
+    if (window.THREE) return start();
+    const s = document.createElement('script');
+    s.src = url('vendor/three.min.js');
+    s.onload = start;
+    s.onerror = () => { fb.textContent = MSG.noLib; };
+    document.head.appendChild(s);
+  };
   if (box) {
-    if (window.THREE) start();
-    else fb.textContent = 'Der 360°-Rundgang konnte nicht geladen werden. Bitte laden Sie die Seite neu.';
+    if ('IntersectionObserver' in window) {
+      const o = new IntersectionObserver(es => {
+        if (es.some(e => e.isIntersecting)) { o.disconnect(); boot(); }
+      }, { rootMargin: '600px 0px' });
+      o.observe(box);
+    } else boot();
   }
 }

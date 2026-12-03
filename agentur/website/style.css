@@ -1,17 +1,19 @@
 /* VOICE   occasion: a premium Zürich studio site, calm and confident, few hues
    IDEA    a lakeside building at blue hour, calm and premium
-   PICTURE full-bleed photo (img/hero.jpg) with a dark fade on the left for the headline
+   PICTURE full-bleed photo (img/hero.webp, img/hero-tag.webp by day) with a fade on the left for the headline
    COLOUR  graphite ground #0f1114, warm white ink, glacier blue light, Swiss red accent
    TYPE    Archivo expanded 800 for headings + Archivo for text
    LAYOUT  laptop: scene full-bleed, title in the quiet sky top-left; phone: title, then scene, then CTA */
 
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{color-scheme:dark;--bg:#0f1114;--bg2:#15181d;--surf:#1b1f25;--line:#2b3038;--ink:#f2f0eb;--mute:#a9afb8;--red:#e4262f;--ice:#8fc3d6;--max:1240px;
 --nav:#0f1114e6;--vis:#20252c;--hover:#454c57;--chip:#d4d8dd;--field:#3a404a;--shadow:#0007;--glow:#1a0f12;--legal:#cfd3d8;
---hero-bg:#0c1016;--hero-fade:#0c1016;--hero-sub:#c9cdd3;--ghost-bg:#0f111466;--ghost-line:#ffffff40}
+--hero-bg:#0c1016;--hero-img:url(img/hero.webp);--fade-a:#0c1016eb;--fade-b:#0c1016a8;--hero-sub:#c9cdd3;--ghost-bg:#0f111466;--ghost-line:#ffffff40}
 /* Tagmodus */
 [data-theme=light]{color-scheme:light;--bg:#f6f4ef;--bg2:#eeebe4;--surf:#fff;--line:#dedad1;--ink:#15181d;--mute:#59606a;--red:#d71f28;--ice:#2c7391;
 --nav:#f6f4efe6;--vis:#e7e3db;--hover:#c4beb2;--chip:#3b4048;--field:#cdc7bb;--shadow:#00000024;--glow:#f7e4e2;--legal:#2b3038;
---hero-bg:#dfe9f0;--hero-fade:#f6f4ef;--hero-sub:#2b3038;--ghost-bg:#ffffffa6;--ghost-line:#15181d40}
+--hero-bg:#dfe9f0;--hero-img:url(img/hero-tag.webp);--fade-a:#f6f4efeb;--fade-b:#f6f4efa8;--hero-sub:#2b3038;--ghost-bg:#ffffffa6;--ghost-line:#15181d40}
 body{transition:background-color .3s,color .3s}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -47,12 +49,9 @@ p{margin:0}
 
 /* hero */
 .hero{position:relative;background:var(--hero-bg);overflow:hidden}
-#fade stop{stop-color:var(--hero-fade)}
-.hero-fig .day{display:none}
-[data-theme=light] .hero-fig .day{display:inline}
-[data-theme=light] .hero-fig .night{display:none}
-.hero-fig{position:absolute;inset:0}
-.hero-fig svg{width:100%;height:100%;display:block}
+
+.hero-fig{position:absolute;inset:0;background:var(--hero-bg) var(--hero-img) right bottom/cover no-repeat}
+.hero-fig::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--fade-a) 0%,var(--fade-b) 45%,transparent 68%)}
 .hero .wrap{position:relative;min-height:clamp(600px,84svh,800px);display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(56px,9vh,110px) max(5vw,16px) 0}
 .hero h1{max-width:13em}
 .hero .lead{margin-top:22px;color:var(--hero-sub);max-width:30em}
@@ -155,7 +154,7 @@ footer a:hover{color:var(--ink)}
 .hero .wrap{display:contents}
 .hero h1{order:1;padding:36px max(5vw,16px) 8px}
 .hero-fig{position:relative;order:2;height:68vw;overflow:hidden}
-.hero-fig svg{position:absolute;max-width:none;width:250%;height:auto;aspect-ratio:12/7;right:-25%;bottom:-15vw}
+.hero-fig::before{display:none}
 .hero .lead,.hero .cta,.hero .facts{order:3;margin-left:max(5vw,16px);margin-right:max(5vw,16px)}
 .hero .lead{margin-top:20px}
 .hero .cta{margin-top:24px}
@@ -354,4 +353,44 @@ html{scroll-behavior:auto}
 .theme .moon{display:none}
 [data-theme=light] .theme .sun{display:none}
 [data-theme=light] .theme .moon{display:block}
-@media(max-width:600px){.nav .wrap{gap:12px}}
+@media(max-width:600px){.nav .wrap{gap:8px}.logo{white-space:nowrap;font-size:17px}.theme,.lang,.burger{width:40px;min-width:40px;height:40px;padding:0}}
+/* Preisrechner */
+.calc{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0;margin-top:56px;background:var(--surf);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.calc[hidden]{display:none}
+.calc-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;padding:clamp(20px,3vw,34px)}
+.calc-g{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.calc-g legend{font-weight:700;font-size:15px;margin-bottom:10px;padding:0}
+.opt{position:relative;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0;min-height:0}
+.opt span{display:inline-flex;align-items:baseline;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;line-height:1.3;transition:background .15s,border-color .15s,color .15s}
+.opt small{color:var(--mute);font-size:12px;font-variant-numeric:tabular-nums}
+.opt:hover span{border-color:var(--mute)}
+.opt input:checked+span{background:var(--red);border-color:var(--red);color:#fff}
+.opt input:checked+span small{color:#ffffffcc}
+.opt input:focus-visible+span{outline:2px solid var(--ice);outline-offset:2px}
+.calc-res{background:var(--bg2);border-left:1px solid var(--line);padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;gap:14px}
+.calc-head{grid-column:1/-1;display:grid;gap:6px}
+.calc-head h3{font-size:clamp(22px,2.2vw,28px)}
+.calc-sub{color:var(--mute);font-size:15px}
+.calc-out{display:grid;gap:10px;min-height:76px;align-content:start}
+.calc-res{justify-content:center}
+.calc-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.calc-row span{color:var(--mute);font-size:15px}
+.calc-row b{font-size:clamp(22px,2.2vw,28px);font-stretch:112%;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.calc-empty{color:var(--mute);font-size:15px}
+.calc-res .btn{align-self:flex-start}
+.calc-res .btn:disabled{opacity:.45;cursor:not-allowed}
+.calc-note{color:var(--mute);font-size:13px}
+@media(max-width:1000px){.calc{grid-template-columns:minmax(0,1fr)}.calc-res{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:600px){.calc-opts{grid-template-columns:minmax(0,1fr)}.calc{overflow:visible}.calc-res{position:sticky;bottom:0;z-index:4;border-radius:0 0 22px 22px;box-shadow:0 -10px 24px #0003;gap:10px;padding:16px 20px}.calc-out{min-height:0}.calc-row b{font-size:20px}.calc-note{display:none}}
+/* WhatsApp & Termin */
+.js-book{margin-top:24px}
+.wa-float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;gap:8px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 10px 26px #0005;transition:transform .2s}
+.wa-float:hover{transform:translateY(-2px)}
+.wa-float svg{width:24px;height:24px}
+.wa-float[hidden],[hidden]{display:none!important}
+@media(max-width:600px){.wa-float span{display:none}.wa-float{padding:14px}}
+/* Sprachumschalter */
+.lang{display:inline-grid;place-items:center;height:44px;min-width:44px;padding:0 10px;flex:none;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;color:var(--ink);transition:border-color .2s}
+.lang:hover{border-color:var(--ink)}
+@media(max-width:360px){.nav .wrap{gap:6px;padding-inline:12px}.logo{font-size:15px;gap:8px}.logo .mark{width:26px;height:26px}}
