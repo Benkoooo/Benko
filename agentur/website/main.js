@@ -11,7 +11,6 @@
   const form = document.getElementById('form');
   const msg = document.getElementById('msg');
   const year = document.getElementById('year');
-  const scene = document.getElementById('scene');
 
   if (year) year.textContent = String(new Date().getFullYear());
 
@@ -36,12 +35,6 @@
     }));
   }
 
-  // Drohne anhalten, wenn reduzierte Bewegung gewünscht ist
-  const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (scene && still && scene.pauseAnimations) {
-    scene.pauseAnimations();
-    scene.setCurrentTime(5);
-  }
 
   const show = (html) => { msg.innerHTML = html; msg.classList.add('show'); };
   const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

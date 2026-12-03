@@ -34,7 +34,8 @@ Alle Bilder liegen im Ordner `img/`. Aktuell sind es KI-generierte Symbolbilder 
 | `img/vorher.jpg` | Vorher-Nachher-Regler, links (Drohnenfoto) | Querformat 4:3, z. B. 1600×1200 |
 | `img/nachher.jpg` | Vorher-Nachher-Regler, rechts (KI-Visualisierung) | gleicher Ausschnitt wie vorher.jpg |
 | `img/hero.jpg` | Grosses Bild oben (Gebäude rechts, links Platz für Text) | Breitformat 21:9, z. B. 2240×960 |
-| `img/brot.jpg` | Website-Beispiel „Bäckerei Muster“ | 4:3 |
+| `img/brot.jpg` | Website-Beispiel „Bäckerei Muster“, grosses Bild | 4:3 |
+| `img/zopf.jpg`, `img/nusstorte.jpg`, `img/laden.jpg` | Website-Beispiel, drei kleine Bilder unten | 4:3, z. B. 480×360 |
 | `img/branche-immobilien.jpg`, `branche-hotel.jpg`, `branche-kmu.jpg`, `branche-bau.jpg` | Abschnitt „Für wen wir arbeiten“ | 4:3, z. B. 800×600 |
 | `img/pano-wohnen.jpg`, `img/pano-schlafen.jpg` | 360°-Rundgang | 360°-Panorama 2:1 (equirektangulär), z. B. 4096×2048, direkt aus der 360°-Kamera |
 
